@@ -1,4 +1,5 @@
 import os
+
 from config import DATA_DIR, MODELS_DIR
 
 try:

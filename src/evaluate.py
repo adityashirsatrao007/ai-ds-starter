@@ -1,5 +1,6 @@
 from config import MODELS_DIR
 
+
 def evaluate():
     print(f"Evaluating models from {MODELS_DIR}")
 
